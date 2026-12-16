@@ -2,7 +2,7 @@
 
 **Julian L. Avila-Martinez**  
 *Computational Physicist · Scientific Software Developer · SciML & Mathematical Modeling*  
-**B.Sc. in Physics (*Pregrado en Física*)** — Universidad Distrital Francisco José de Caldas (Bogotá D.C., Colombia · Graduation: December 2026)  
+**B.Sc. in Physics (*Pregrado en Física*)** — Universidad Distrital Francisco José de Caldas (UD, Bogotá D.C., Colombia · Graduated: December 11, 2026)  
 **Interactive Quarto Gallery:** [`../notebooks/index.html`](../notebooks/index.html)
 
 ---

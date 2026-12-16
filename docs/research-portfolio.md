@@ -1,19 +1,20 @@
 # Academic Research Portfolio
 
 **Julian L. Avila-Martinez**  
-*B.Sc. in Physics (Graduation: December 2026) · Universidad Distrital Francisco José de Caldas (Bogotá D.C., Colombia)*  
+*B.Sc. in Physics (Graduated: December 11, 2026) · Universidad Distrital Francisco José de Caldas (UD, Bogotá D.C., Colombia)*  
 **ORCID:** [`0009-0002-8630-1922`](https://orcid.org/0009-0002-8630-1922) · **CvLAC (Minciencias):** [`0002012647`](https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0002012647) · **GitHub:** [`@Julian-L-Avila`](https://github.com/Julian-L-Avila)
 
 ---
 
-## 1. Undergraduate Thesis (*Trabajo de Grado* — Nominated for *Mención Meritoria*)
+## 1. Undergraduate Thesis (*Trabajo de Grado* — Awarded *Mención Meritoria*)
 
 ### *Foundations of the Dirac Equation: From Relativistic Principles to Clifford Algebras*
-- **Institution:** Universidad Distrital Francisco José de Caldas, Facultad de Ciencias Matemáticas y Naturales, Programa Académico de Física
+- **Institution:** Universidad Distrital Francisco José de Caldas (UD), Facultad de Ciencias Matemáticas y Naturales, Programa Académico de Física
 - **Modality:** Research Monograph (Written in English · Defended under *Acta de Sustentación No. 020 de 2026*)
-- **Honors:** **Nominated for Meritorious Thesis Mention (*Mención Meritoria*)**
-- **Graduation Date:** December 2026 (All academic requirements fulfilled)
-- **Thesis Advisor (*Director*):** **Dr. Asdrúbal Moreno-Mosquera** (Tenured Professor & Physics Program Coordinator, UDFJC; Ph.D. in Physics, Universidad de Salamanca, Spain — IUFFyM, `amorenom@udistrital.edu.co`)
+- **Honors:** **Awarded Meritorious Thesis Distinction (*Mención Meritoria*)**
+- **Graduation Date:** December 11, 2026 (Degree conferred)
+- **Thesis Advisor (*Director*):** **Dr. Asdrúbal Moreno-Mosquera** (Tenured Professor & Physics Program Coordinator, UD; Ph.D. in Physics, Universidad de Salamanca, Spain — IUFFyM, `amorenom@udistrital.edu.co`)
+- **Institutional Repository (RIUD):** [`https://hdl.handle.net/11349/104011`](https://hdl.handle.net/11349/104011)
 - **Direct Files in Repository ([`projects/01-mathematical-and-theoretical-physics/undergraduate-thesis-dirac-clifford/`](../projects/01-mathematical-and-theoretical-physics/undergraduate-thesis-dirac-clifford/)):**
   - **Full Thesis Monograph (PDF):** [`foundations-of-the-dirac-equation-thesis.pdf`](../projects/01-mathematical-and-theoretical-physics/undergraduate-thesis-dirac-clifford/foundations-of-the-dirac-equation-thesis.pdf)
   - **Thesis Defense Slides (PDF):** [`thesis-defense-slides.pdf`](../projects/01-mathematical-and-theoretical-physics/undergraduate-thesis-dirac-clifford/thesis-defense-slides.pdf)
@@ -54,8 +55,8 @@
 ## 3. Relativistic Magnetohydrodynamics (RRMHD) — CUEVA Research Group
 
 ### Researcher in Resistive Relativistic Magnetohydrodynamics (2024 – Present)
-- **Research Group:** **CUEVA** (*Grupo de Investigación CUEVA*, UDFJC)
-- **Advisor:** **Dr. Sergio Miranda Aranguren** (Associate Professor, UDFJC; Ph.D. in Physics, Universitat de València, Spain, `smirandaa@udistrital.edu.co`)
+- **Research Group:** **CUEVA** (*Grupo de Investigación CUEVA*, UD)
+- **Advisor:** **Dr. Sergio Miranda Aranguren** (Associate Professor, UD; Ph.D. in Physics, Universitat de València, Spain, `smirandaa@udistrital.edu.co`)
 - **Research Contributions:**
   - Derived $3+1$ covariant tensor representations of Resistive Relativistic Magnetohydrodynamics (RRMHD), coupling stress-energy conservation ($\nabla_\mu T^{\mu\nu} = 0$) with Maxwell's equations and the relativistic Ohm's law.
   - Modeled nonlinear hyperbolic systems of conservation laws governing relativistic astrophysical slab jets, Kelvin–Helmholtz/kink instabilities, and resistive current sheets.
@@ -63,7 +64,7 @@
 - **Conference Poster Presentations & Awards in CUEVA:**
   1. **XXX Congreso Nacional de Física (Oct 2025, Manizales, Colombia):** *"Estudio Numérico de Jets Relativistas en el Marco de la RRMHD"* (Poster).
   2. **Colombian Congress of Astronomy and Astrophysics — CoCoA 2024 (Nov 2024, Bucaramanga, Colombia):** *"Slab Jet: Numerical Study Using the RRMHD Framework"* (Poster).
-  3. **I Semana de las Ciencias, UDFJC (Nov 2023, Bogotá, Colombia) — Award Winner:** *"Asymmetric Capacitor – Lifter"* (Co-authors: A. Pineda-Morales, J. Ríos-Maecha; **Winner of the Best Poster Award in the Research Seedbed Category / *Modalidad Semillero de Investigación***).
+  3. **I Semana de las Ciencias, UD (Nov 2023, Bogotá, Colombia) — Award Winner:** *"Asymmetric Capacitor – Lifter"* (Co-authors: A. Pineda-Morales, J. Ríos-Maecha; **Winner of the Best Poster Award in the Research Seedbed Category / *Modalidad Semillero de Investigación***).
 
 ---
 

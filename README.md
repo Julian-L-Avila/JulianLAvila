@@ -8,8 +8,8 @@
 [![Languages](https://img.shields.io/badge/Languages-ES_(Native)_%7C_EN_(C1)_%7C_DE_(B1)-58187C)](#4-teaching-academic-governance--scientific-symposia)
 
 > **Theoretical & Computational Physicist · Scientific Software Developer (Python / C++17 / Fortran 95 / Julia) · SciML & Mathematical Modeling**  
-> **B.Sc. in Physics (*Pregrado en Física*)** — Universidad Distrital Francisco José de Caldas (Bogotá D.C., Colombia · Graduation: December 2026)  
-> **Undergraduate Thesis (*Monograph, Nominated for Mención Meritoria*):** [*"Foundations of the Dirac Equation: From Relativistic Principles to Clifford Algebras"*](projects/01-mathematical-and-theoretical-physics/undergraduate-thesis-dirac-clifford/foundations-of-the-dirac-equation-thesis.pdf) — Advisor: **Dr. Asdrúbal Moreno-Mosquera** (Ph.D. in Physics, Universidad de Salamanca, Spain — IUFFyM)
+> **B.Sc. in Physics (*Pregrado en Física*)** — Universidad Distrital Francisco José de Caldas (UD, Bogotá D.C., Colombia · Graduated: December 11, 2026)  
+> **Undergraduate Thesis (*Monograph — Awarded Mención Meritoria*):** [*"Foundations of the Dirac Equation: From Relativistic Principles to Clifford Algebras"*](https://hdl.handle.net/11349/104011) ([RIUD Handle](https://hdl.handle.net/11349/104011) · [Local PDF Mirror](projects/01-mathematical-and-theoretical-physics/undergraduate-thesis-dirac-clifford/foundations-of-the-dirac-equation-thesis.pdf)) — Advisor: **Dr. Asdrúbal Moreno-Mosquera** (Ph.D. in Physics, Universidad de Salamanca, Spain — IUFFyM)
 
 ---
 
@@ -18,11 +18,11 @@
 
 <br>
 
-**Julian L. Avila-Martinez** es físico teórico y computacional de la **Universidad Distrital Francisco José de Caldas** (Bogotá D.C., Colombia; graduación: diciembre de 2026, con totalidad del plan de estudios y sustentación de trabajo de grado culminadas).
+**Julian L. Avila-Martinez** es físico teórico y computacional graduado de la **Universidad Distrital Francisco José de Caldas (UD)** (Bogotá D.C., Colombia; grado otorgado el 11 de diciembre de 2026).
 
-- **Trabajo de Grado (Monografía en inglés, nominada a *Mención Meritoria*):** [*"Foundations of the Dirac Equation: From Relativistic Principles to Clifford Algebras"*](projects/01-mathematical-and-theoretical-physics/undergraduate-thesis-dirac-clifford/foundations-of-the-dirac-equation-thesis.pdf), dirigida por el **Dr. Asdrúbal Moreno-Mosquera** (Doctor en Física, Universidad de Salamanca, España — IUFFyM).
+- **Trabajo de Grado (Monografía en inglés, galardonada con *Mención Meritoria*):** [*"Foundations of the Dirac Equation: From Relativistic Principles to Clifford Algebras"*](https://hdl.handle.net/11349/104011) ([Repositorio Institucional RIUD](https://hdl.handle.net/11349/104011) · [PDF local](projects/01-mathematical-and-theoretical-physics/undergraduate-thesis-dirac-clifford/foundations-of-the-dirac-equation-thesis.pdf)), dirigida por el **Dr. Asdrúbal Moreno-Mosquera** (Doctor en Física, Universidad de Salamanca, España — IUFFyM).
 - **Investigación y Software Científico:** Coautor de la librería científica híbrida C++17/`pybind11`/Python [**`dirac-solver`**](projects/02-computational-physics-and-software/dirac-equation-solver/) (registro de software en trámite, 2026); investigador en Magnetohidrodinámica Relativista Resistiva (**RRMHD**) en el **Grupo CUEVA** (bajo la dirección del **Dr. Sergio Miranda Aranguren**, Ph.D. U. de València); coautor de investigaciones sobre generación quiral de masa en neutrinos ([**Tercer Mejor Póster en Física de Partículas, CIFI-SEMA 2026**](projects/01-mathematical-and-theoretical-physics/chiral-dirac-and-neutrino-mass/cifi-sema-2026-poster.pdf), junto al **Dr. José Alfonso Leyva Rojas**, PU Javeriana); desarrollador de benchmarks numéricos en 5 lenguajes (Fortran 90, C, C++, Python, MATLAB), redes neuronales informadas por la física (**PINNs**) y clasificación de colisiones del **LHC** con 11 modelos de Machine Learning.
-- **Liderazgo, Docencia y Simposios:** Fundador y guía del **Clifford Seminar Group** (UDFJC), **Monitor Académico** del Departamento de Física (2025–2026, *Métodos Matemáticos de la Física*, *Cálculo Vectorial*, *Álgebra Lineal*, *Física I y II*), **Representante Estudiantil Electo ante el Consejo Curricular de Física** (2024–2025), **Miembro Fundador del Capítulo Estudiantil de Acolfísica (UDFJC)** y coorganizador del [**Simposio Centenario de la Ecuación de Schrödinger (2026)**](https://udpuj.github.io/simposio-centenario-schr-dinger) y del [**Simposio La Mecánica Cuántica en su Centenario (2025)**](https://udpuj.github.io/simposio-centenario-cuantica/).
+- **Liderazgo, Docencia y Simposios:** Fundador y guía del **Clifford Seminar Group** (UD), **Monitor Académico** del Departamento de Física (2025–2026, *Métodos Matemáticos de la Física*, *Cálculo Vectorial*, *Álgebra Lineal*, *Física I y II*), **Representante Estudiantil Electo ante el Consejo Curricular de Física** (2024–2025), **Miembro Fundador del Capítulo Estudiantil de Acolfísica (UD)** y coorganizador del [**Simposio Centenario de la Ecuación de Schrödinger (2026)**](https://udpuj.github.io/simposio-centenario-schr-dinger) y del [**Simposio La Mecánica Cuántica en su Centenario (2025)**](https://udpuj.github.io/simposio-centenario-cuantica/).
 - **Idiomas:** Español (Nativo), Inglés (**C1** — IELTS Academic `8.0`), Alemán (**B1**).
 
 </details>
@@ -47,7 +47,7 @@
 ## 1. Profile Perspectives: Academic Research vs. Scientific Computing & Industry
 
 ### 🎓 Academic & Theoretical Physics Perspective
-- **Spacetime Clifford Algebras & Relativistic Spinor Theory:** Coordinate-free reconstruction of the Dirac field via real Clifford algebras $\mathcal{C}\ell_{1,3}(\mathbb{R})$, the double cover $\mathrm{Spin}^+(1,3) \to \mathrm{SO}^+(1,3)$, even-multivector spinors $\psi = \rho^{1/2} e^{\beta I / 2} R$, Yvon–Takabayashi relativistic hydrodynamics, and Fierz–Pauli–Kofink bilinear identities ([Undergraduate Thesis Monograph](projects/01-mathematical-and-theoretical-physics/undergraduate-thesis-dirac-clifford/foundations-of-the-dirac-equation-thesis.pdf), nominated for *Mención Meritoria*).
+- **Spacetime Clifford Algebras & Relativistic Spinor Theory:** Coordinate-free reconstruction of the Dirac field via real Clifford algebras $\mathcal{C}\ell_{1,3}(\mathbb{R})$, the double cover $\mathrm{Spin}^+(1,3) \to \mathrm{SO}^+(1,3)$, even-multivector spinors $\psi = \rho^{1/2} e^{\beta I / 2} R$, Yvon–Takabayashi relativistic hydrodynamics, and Fierz–Pauli–Kofink bilinear identities ([Undergraduate Thesis Monograph](https://hdl.handle.net/11349/104011) · [Local PDF](projects/01-mathematical-and-theoretical-physics/undergraduate-thesis-dirac-clifford/foundations-of-the-dirac-equation-thesis.pdf), awarded *Mención Meritoria*).
 - **Chiral Fermion Mass Generation & Neutrino Phenomenology:** Pseudo-Hermitian chiral mass matrix $M = m_1 \mathbb{I}_4 + i m_2 \gamma^5$ ($\eta H \eta^{-1} = H^\dagger$) generating seesaw mass splittings $m_\pm = m_1 \pm \sqrt{m_1^2 - m_2^2}$ ([Third Best Poster Award in Particle Physics, CIFI-SEMA 2026](projects/01-mathematical-and-theoretical-physics/chiral-dirac-and-neutrino-mass/cifi-sema-2026-poster.pdf); manuscript *"Hermiticity and Mass Generation in the Chiral Dirac Equation"* in preparation).
 - **Relativistic Magnetohydrodynamics (RRMHD — CUEVA Research Group):** $3+1$ covariant tensor formulation coupling $\nabla_\mu T^{\mu\nu} = 0$ with Maxwell's equations and relativistic Ohm's law for astrophysical slab jets and resistive current sheets (Fortran 95 & Python; presented at **CoCoA 2024** and **XXX Congreso Nacional de Física 2025**).
 - **Topological Phases of Matter & Semiclassical Asymptotics:** Classification of topological insulators/superconductors via Clifford algebra extensions $\mathcal{C}\ell_{p,q} \to \mathcal{C}\ell_{p,q+1}$ and Bott periodicity ([ISQSE 2025 Talk](projects/01-mathematical-and-theoretical-physics/topological-phases-and-jwkb/survey-topological-phases-iqse2025.pdf)), eikonal Hamilton–Jacobi to Schrödinger JWKB asymptotics ([XXX CNF 2025 Talk](projects/01-mathematical-and-theoretical-physics/topological-phases-and-jwkb/eikonal-jwkb-xxxcnf2025.pdf)), and the historical fragmentation of geometric formalisms ([III Semana de la Ciencia 2026 Talk](projects/01-mathematical-and-theoretical-physics/topological-phases-and-jwkb/guerra-vectorial-2026.pdf)).
@@ -109,14 +109,14 @@ All computational notebooks (`.ipynb`) and simulation kernels (`.py`, `.cpp`, `.
 
 ## 4. Teaching, Academic Governance & Scientific Symposia
 
-- **Founder & Seminar Leader — Clifford Seminar Group (UDFJC, 2026 – Present):** Founded and guides the interdisciplinary research and reading seminar on Clifford algebras and spinor geometry in theoretical physics, implementing the German *Thesenpapier* methodology.
-- **Academic Monitor (Teaching Assistant), Department of Physics, UDFJC (Terms 2025-1, 2026-1):** Led 14 hours/week of recitation, problem-set design, and reference solution authoring across *Mathematical Methods for Physicists* (quaternions, Lie algebras, Sturm–Liouville theory, Galileo/Lorentz groups, PDEs), *Vector Calculus (Mathematics I–III)*, *Linear Algebra & Geometry*, and *Physics I & II*.
-- **Elected Student Representative — Curricular Council of Physics (*Consejo Curricular de Física*), UDFJC (2024 – 2025):** Contributed to curriculum governance, syllabus review, and academic policy evaluation.
-- **Founding Member — Colombian Physics Society (*Acolfísica*) Student Chapter at UDFJC (2025 – Present).**
-- **Scientific Event Co-Organizer (UDFJC – Pontificia Universidad Javeriana):**
+- **Founder & Seminar Leader — Clifford Seminar Group (UD, 2026 – Present):** Founded and guides the interdisciplinary research and reading seminar on Clifford algebras and spinor geometry in theoretical physics, implementing the German *Thesenpapier* methodology.
+- **Academic Monitor (Teaching Assistant), Department of Physics, UD (Terms 2025-1, 2026-1):** Led 14 hours/week of recitation, problem-set design, and reference solution authoring across *Mathematical Methods for Physicists* (quaternions, Lie algebras, Sturm–Liouville theory, Galileo/Lorentz groups, PDEs), *Vector Calculus (Mathematics I–III)*, *Linear Algebra & Geometry*, and *Physics I & II*.
+- **Elected Student Representative — Curricular Council of Physics (*Consejo Curricular de Física*), UD (2024 – 2025):** Contributed to curriculum governance, syllabus review, and academic policy evaluation.
+- **Founding Member — Colombian Physics Society (*Acolfísica*) Student Chapter at UD (2025 – Present).**
+- **Scientific Event Co-Organizer (UD – Pontificia Universidad Javeriana):**
   - [**Simposio Centenario de la Ecuación de Schrödinger (2026)**](https://udpuj.github.io/simposio-centenario-schr-dinger)
   - [**Simposio La Mecánica Cuántica en su Centenario (Nov 2025)**](https://udpuj.github.io/simposio-centenario-cuantica/)
-  - Committee member for *Horizontes Cuánticos: Aplicaciones y Desafíos en Colombia* (Sep 2025, UDFJC) and *II Semana de la Ciencia* (Oct 2024, UDFJC).
+  - Committee member for *Horizontes Cuánticos: Aplicaciones y Desafíos en Colombia* (Sep 2025, UD) and *II Semana de la Ciencia* (Oct 2024, UD).
 - **Languages:** **Spanish** (Native) · **English** (**C1 CEFR — IELTS Academic Overall Band 8.0**) · **German** (**B1 CEFR**).
 
 ---
@@ -129,6 +129,6 @@ All computational notebooks (`.ipynb`) and simulation kernels (`.py`, `.cpp`, `.
 - **Minciencias CvLAC:** [`cod_rh=0002012647`](https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0002012647)
 - **LinkedIn:** [`https://www.linkedin.com/in/julian-avila-321161285`](https://www.linkedin.com/in/julian-avila-321161285)
 - **Academic References:**
-  - **Dr. Asdrúbal Moreno-Mosquera** — Tenured Professor & Physics Coordinator, UDFJC (Ph.D. in Physics, Universidad de Salamanca, Spain — IUFFyM) · [`amorenom@udistrital.edu.co`](mailto:amorenom@udistrital.edu.co)
+  - **Dr. Asdrúbal Moreno-Mosquera** — Tenured Professor & Physics Coordinator, UD (Ph.D. in Physics, Universidad de Salamanca, Spain — IUFFyM) · [`amorenom@udistrital.edu.co`](mailto:amorenom@udistrital.edu.co)
   - **Dr. José Alfonso Leyva Rojas** — Tenured Professor, Pontificia Universidad Javeriana (Ph.D. in Physics, JGU Mainz, Germany) · [`leyvaa@javeriana.edu.co`](mailto:leyvaa@javeriana.edu.co)
-  - **Dr. Sergio Miranda Aranguren** — Associate Professor, UDFJC & Director of CUEVA Research Group (Ph.D. in Physics, Universitat de València, Spain) · [`smirandaa@udistrital.edu.co`](mailto:smirandaa@udistrital.edu.co)
+  - **Dr. Sergio Miranda Aranguren** — Associate Professor, UD & Director of CUEVA Research Group (Ph.D. in Physics, Universitat de València, Spain) · [`smirandaa@udistrital.edu.co`](mailto:smirandaa@udistrital.edu.co)
